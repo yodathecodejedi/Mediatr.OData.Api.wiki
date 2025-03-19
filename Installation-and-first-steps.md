@@ -1,5 +1,3 @@
-# Installation and first steps
-
 All the steps of using the package are taken from the example project, so I you want to skip the step by step tutorial you can just spin up the example project and see how things work. 
 
 ### Step 1 Installation
