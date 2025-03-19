@@ -1,4 +1,4 @@
 Navigation
 
 * [Home](https://github.com/dpronk/Mediatr.OData.Api/wiki)
-* [Introduction](https://github.com/dpronk/Mediatr.OData.Api/wiki/Introduction)
+* [Installation and steps](https://github.com/dpronk/Mediatr.OData.Api/wiki/Introduction)
