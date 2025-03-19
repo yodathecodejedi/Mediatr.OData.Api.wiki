@@ -1,5 +1,15 @@
 Navigation
 
 * [Home](wiki)
-* [Installation and first steps](1.-Installation-and-first-steps)
-* [Atrribute usage](https://github.com/dpronk/Mediatr.OData.Api/wiki/Attribute-usage)
+* [Installation and first steps](Installation-and-first-steps)
+* [Configuration options](Configuration-options)
+* [Interfaces](Interfaces)
+* [Attribute usage](Attribute-usage)
+* [Use OData to query the domainmodel](Use-OData-to-query-the-domainmodel)
+* [Select properties of a domainobject using OData](Select-properties-of-a-domainobject-using-OData)
+* [Join domainobjects using OData](Join-domainobjects-using-OData)
+* [Order results using OData](Order-results-using-OData)
+* [Filter results using OData](Filter-results-using-OData)
+* [Page results using OData](Page-results-using-OData)
+* [Aggregate data with OData](Aggregate-data-with-OData)
+* [Count results with OData](Count-results-with-OData)
